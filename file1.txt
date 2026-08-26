@@ -1,1 +1,1 @@
-this is only for precticing git
+this is only for practicing git
